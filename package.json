@@ -1,0 +1,17 @@
+{
+  "name": "itchio-web",
+  "version": "1.0.0",
+  "description": "A web frontend for itchio-downloader. Paste an itch.io URL, get a zip in your browser.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "itchio-downloader": "^1.2.0"
+  }
+}

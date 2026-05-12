@@ -1,0 +1,16 @@
+# fly.toml — rename `app` to whatever you set during `fly launch`.
+app = "itchfetch"
+primary_region = "ord"  # Chicago — change to whatever's near you
+
+[build]
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0  # scale to zero when idle (free tier friendly)
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"  # bump to 1gb if you download big games

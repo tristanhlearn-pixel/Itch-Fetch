@@ -1,0 +1,10 @@
+# render.yaml — Render reads this when you create a Blueprint from your repo.
+services:
+  - type: web
+    name: itchfetch
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
